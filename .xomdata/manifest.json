@@ -103,5 +103,6 @@
   "practice/sql/medium/medium-join-076/solution.sql": "bb05d71c67376389ac26e0a433e2940c63fb83cb696e12d713c69752f6f4b91c",
   "practice/sql/medium/medium-coalesce-040/solution.sql": "08348c6007670710bcce754441a33851fa550220f366c25ea0a2e0be75d4a6a4",
   "practice/sql/medium/medium-subquery-028/solution.sql": "eeca790c12dd0ff13bcd4c364267f7ab536dc1e47f253c98a9735a2d27af4ba6",
-  "practice/sql/medium/medium-winjoin-001/solution.sql": "db6b82ef0aa0e56eb503e3555771c21dc6972f6868df0115c4558423111e213e"
+  "practice/sql/medium/medium-winjoin-001/solution.sql": "db6b82ef0aa0e56eb503e3555771c21dc6972f6868df0115c4558423111e213e",
+  "practice/sql/medium/medium-leftjoin-031/solution.sql": "54c0c22830e2af20ecf265f90df8b5470ed65f4992bf2137c44b12864b89f27c"
 }
